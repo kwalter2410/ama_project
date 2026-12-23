@@ -1,0 +1,30 @@
+# install torch separately from the CUDA index (see README), not from this file
+# --- core ---
+numpy
+pandas
+scipy
+scikit-learn
+# --- baselines ---
+xgboost
+lightgbm
+catboost
+# --- tuning and statistics ---
+optuna
+scikit-posthocs      # Nemenyi test + critical difference diagram
+# --- interpretability ---
+shap
+# --- data ---
+ucimlrepo            # download UCI datasets by ID
+# --- plotting ---
+matplotlib
+seaborn
+# --- utilities ---
+pyyaml
+tqdm
+pytest<9            # pytest 9.2 raises INTERNALERROR on Python 3.10.0
+ipykernel
+# --- report & slide ---
+python-docx
+python-pptx
+pymupdf             # PDF -> images for visual checks
+pywin32; sys_platform == "win32"   # PDF export through Word/PowerPoint

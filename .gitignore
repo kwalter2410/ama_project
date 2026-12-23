@@ -1,0 +1,23 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# data and results (not committed)
+data/raw/*
+!data/raw/.gitkeep
+results/*
+!results/.gitkeep
+
+# optuna / log
+*.db
+*.log
+catboost_info/
+
+# IDE / OS
+.vscode/
+Thumbs.db
+docs/*.docx.tmp
+~$*
